@@ -14,7 +14,7 @@
 </head>
 <body>
 <h1>NEET Prep AI – Privacy Policy</h1>
-<p class="muted">Effective date: 1 November 2026 · Last updated: 23 November 2026</p>
+<p class="muted">Effective date: 1 November 2026 · Last updated: 30 November 2026</p>
 
 <p>NEET Prep AI ("the app") is an Android app developed by Aniruddha, an individual developer. It helps students prepare for
 the NEET (UG) exam with chapter notes, AI-written study guides and practice tests, an AI tutor, progress tracking, exam
@@ -22,9 +22,10 @@ reminders and study breaks. This policy explains what information the app handle
 
 <h2>Summary</h2>
 <ul>
-  <li>No account, no sign-in, no analytics and no crash-reporting SDKs.</li>
+  <li>No account and no sign-in. The app has no analytics or crash reporting of its own. To read photos on your phone it uses Google ML Kit, which sends Google basic device and performance information (see "Other connections"); the photo itself is not sent.</li>
   <li>Your name, class, exam date, progress and settings stay on your phone.</li>
   <li>When you use an AI feature, your request (text, any photo or PDF you attach in the AI Tutor, and pages of a book you add) is sent to the AI service <strong>you</strong> chose, using your own API key.</li>
+  <li>Without an online AI, everything happens on your phone: the offline tutor answers from the app's own notes, and a photo you attach is read on the phone and sent nowhere.</li>
   <li>The developer has no server and never receives your data, except a report you choose to send.</li>
 </ul>
 
@@ -39,6 +40,9 @@ reminders and study breaks. This policy explains what information the app handle
     PDF itself is not kept. A photo that is personal or not study material is removed from the chat and nothing from it is saved.</li>
   <li><strong>Your AI key:</strong> the API key you paste in is encrypted with the Android Keystore and stored only on this phone.
     It is excluded from backups and is never sent to the developer.</li>
+  <li><strong>Free AI safety:</strong> for Google Gemini and Groq, a short fingerprint of a key that a parent confirmed is on
+    the free plan (not the key itself), and today's count of AI requests, so the app can stop before the free daily limit.
+    Stored only on this phone.</li>
   <li><strong>My book:</strong> photos or a PDF of a chapter you add, and the notes your AI made from them, are kept only on this phone until you remove them. Chapters that older versions saved from ncert.nic.in are deleted when you update.</li>
 </ul>
 <p>If Android backup is turned on in your phone settings, Android may back up your profile and study data to your Google
@@ -71,6 +75,11 @@ storage permission. A photo you take is kept briefly in the app's private cache 
 
 <h2>Other connections</h2>
 <ul>
+  <li><strong>Google ML Kit:</strong> when you attach a photo and no online AI reads it, the app reads its words on your phone
+    with Google ML Kit. The photo stays on your phone. ML Kit sends Google device information (maker, model, Android
+    version), app information and performance metrics (such as how long reading took) for diagnostics and usage
+    analytics, encrypted in transit and not shared with third parties, as described in
+    <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a>.</li>
   <li><strong>Google Play:</strong> after a good test result, the app may show Google Play's own rating card once. Ratings and reviews
     are handled by Google Play under Google's privacy policy; the app does not see them.</li>
 </ul>
